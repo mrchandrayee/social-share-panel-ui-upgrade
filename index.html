@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f5f8"><title>Social Share Panel UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>SOCIAL SHARE PANEL<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <h2 class="section-title">BASIC SHARE PANEL UI</h2>
+  <section class="share-card basic-card" aria-label="Basic share panel">
+    <div class="card-heading"><h3>Share</h3><button class="close-btn" aria-label="Close basic panel">×</button></div>
+    <div class="basic-options">
+      <button class="basic-option" data-platform="WhatsApp"><span class="circle whatsapp"><svg viewBox="0 0 24 24"><path d="M20.2 11.8a8.2 8.2 0 0 1-12.1 7.1L3 20l1.2-4.8A8.2 8.2 0 1 1 20.2 11.8Z"/><path d="M8.2 7.7c.2-.5.5-.5.8-.5h.5c.2 0 .3.1.4.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.3-.1.5.5.9 1.2 1.6 2.1 2.1.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.1.7-1.8.6-1-.2-2.3-.8-3.6-2-1.1-1-1.9-2.3-2.1-3.2-.2-.8.1-1.5.7-2.4Z"/></svg></span><span>WhatsApp</span></button>
+      <button class="basic-option" data-platform="Facebook"><span class="circle facebook"><b>f</b></span><span>Facebook</span></button>
+      <button class="basic-option" data-platform="Instagram"><span class="circle instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.8" r=".8" class="dot"/></svg></span><span>Instagram</span></button>
+      <button class="basic-option" data-platform="X (Twitter)"><span class="circle xbrand"><b>𝕏</b></span><span>X (Twitter)</span></button>
+      <button class="basic-option" data-platform="Copy Link"><span class="circle link"><svg viewBox="0 0 24 24"><path d="M10 13.5 14 10"/><path d="M8.5 15.5 6.8 17.2a4 4 0 0 1-5.7-5.7l4-4a4 4 0 0 1 5.7 0M15.5 8.5l1.7-1.7a4 4 0 0 1 5.7 5.7l-4 4a4 4 0 0 1-5.7 0"/></svg></span><span>Copy Link</span></button>
+      <button class="basic-option" data-platform="More"><span class="circle more"><b>•••</b></span><span>More</span></button>
+    </div>
+  </section>
+
+  <div class="separator"></div>
+  <h2 class="section-title premium-title">PREMIUM SHARE PANEL UI</h2>
+  <section class="share-card premium-card" aria-label="Premium share panel">
+    <div class="premium-heading">
+      <span class="share-mark"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"/></svg></span>
+      <h3>Share this content</h3>
+      <button class="close-btn" aria-label="Close premium panel">×</button>
+    </div>
+    <label class="search-box">
+      <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+      <input id="shareSearch" type="search" placeholder="Search apps or contacts..." autocomplete="off">
+      <button id="clearSearch" class="clear-search" aria-label="Clear search">×</button>
+    </label>
+    <div id="premiumOptions" class="premium-options">
+      <button class="premium-option" data-platform="WhatsApp"><span class="premium-icon whatsapp"><svg viewBox="0 0 24 24"><path d="M20.2 11.8a8.2 8.2 0 0 1-12.1 7.1L3 20l1.2-4.8A8.2 8.2 0 1 1 20.2 11.8Z"/><path d="M8.2 7.7c.2-.5.5-.5.8-.5h.5c.2 0 .3.1.4.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.3-.1.5.5.9 1.2 1.6 2.1 2.1.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.1.7-1.8.6-1-.2-2.3-.8-3.6-2-1.1-1-1.9-2.3-2.1-3.2-.2-.8.1-1.5.7-2.4Z"/></svg></span><span>WhatsApp</span></button>
+      <button class="premium-option" data-platform="Facebook"><span class="premium-icon facebook"><b>f</b></span><span>Facebook</span></button>
+      <button class="premium-option" data-platform="Instagram"><span class="premium-icon instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.5" cy="6.8" r=".8" class="dot"/></svg></span><span>Instagram</span></button>
+      <button class="premium-option" data-platform="X (Twitter)"><span class="premium-icon xbrand"><b>𝕏</b></span><span>X (Twitter)</span></button>
+      <button class="premium-option" data-platform="Copy Link"><span class="premium-icon link"><svg viewBox="0 0 24 24"><path d="M10 13.5 14 10"/><path d="M8.5 15.5 6.8 17.2a4 4 0 0 1-5.7-5.7l4-4a4 4 0 0 1 5.7 0M15.5 8.5l1.7-1.7a4 4 0 0 1 5.7 0l-4 4a4 4 0 0 1-5.7 0"/></svg></span><span>Copy Link</span></button>
+      <button class="premium-option" data-platform="More"><span class="premium-icon more"><b>•••</b></span><span>More</span></button>
+      <button class="premium-option extra-option" data-platform="Telegram"><span class="premium-icon telegram"><b>➤</b></span><span>Telegram</span></button>
+      <button class="premium-option extra-option" data-platform="LinkedIn"><span class="premium-icon linkedin"><b>in</b></span><span>LinkedIn</span></button>
+      <button class="premium-option extra-option" data-platform="Email"><span class="premium-icon email"><b>✉</b></span><span>Email</span></button>
+    </div>
+    <p id="emptyState" class="empty-state" hidden>No matching apps found.</p>
+  </section>
+  <p class="footer">FOLLOW FOR MORE UI INSPIRATION</p>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body></html>
